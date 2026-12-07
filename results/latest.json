@@ -1,6 +1,6 @@
 {
   "link_sample": 3,
-  "measured_at": "2026-11-30T13:21:05+00:00",
+  "measured_at": "2026-12-07T13:20:29+00:00",
   "providers": [
     {
       "ats_family": "Greenhouse",
@@ -29,14 +29,14 @@
         200
       ],
       "latency_ms": {
-        "max": 130.87,
-        "median": 116.78,
-        "min": 109.14
+        "max": 258.34,
+        "median": 209.06,
+        "min": 204.98
       },
-      "payload_bytes": 3823596,
-      "payload_sha256": "948107b6d42f43bd307b3adca4c8d7e4799912aa838a2f36ebcbd020150973d4",
+      "payload_bytes": 3578005,
+      "payload_sha256": "ba5ce2997232f5b5174c2383f28395ea214a252bcf90e5d785e98099dff8be4c",
       "provider": "GitLab",
-      "record_count": 244,
+      "record_count": 230,
       "runs": 3
     },
     {
@@ -66,14 +66,14 @@
         200
       ],
       "latency_ms": {
-        "max": 102.22,
-        "median": 23.17,
-        "min": 21.51
+        "max": 173.86,
+        "median": 52.39,
+        "min": 49.57
       },
-      "payload_bytes": 272768,
-      "payload_sha256": "2a1fe20c6633aa2b20d5a78da07ad47a3c9c9d97757f01dd3a7d972e351923ed",
+      "payload_bytes": 382439,
+      "payload_sha256": "7ed1a07694ff367dd009218630f988cef6e25a5344e45e3f8248589b6adc5fa4",
       "provider": "SearchApi",
-      "record_count": 12,
+      "record_count": 16,
       "runs": 3
     },
     {
@@ -103,14 +103,14 @@
         200
       ],
       "latency_ms": {
-        "max": 3835.97,
-        "median": 2062.05,
-        "min": 306.07
+        "max": 1980.56,
+        "median": 845.32,
+        "min": 693.66
       },
-      "payload_bytes": 5852080,
-      "payload_sha256": "b58f9cd4ca8b527d803fbd4b450353fe367ea2510f623f480d59a38fd1da724e",
+      "payload_bytes": 5871691,
+      "payload_sha256": "003dc5dd1fa1db6664d2c4c20399e7e0f8c83677556ba0373958e034748de0f5",
       "provider": "Palantir",
-      "record_count": 301,
+      "record_count": 302,
       "runs": 3
     },
     {
@@ -125,10 +125,10 @@
       "endpoint": "https://api.smartrecruiters.com/v1/companies/ServiceNow/postings",
       "field_presence_pct": {
         "application_url": 0.0,
-        "id": 100.0,
-        "location": 100.0,
-        "published_at": 100.0,
-        "title": 100.0
+        "id": 0.0,
+        "location": 0.0,
+        "published_at": 0.0,
+        "title": 0.0
       },
       "http_statuses": [
         200,
@@ -136,14 +136,14 @@
         200
       ],
       "latency_ms": {
-        "max": 302.61,
-        "median": 257.33,
-        "min": 239.33
+        "max": 622.07,
+        "median": 309.49,
+        "min": 221.79
       },
-      "payload_bytes": 232356,
-      "payload_sha256": "4267655d1d3acb61d9c2ffd7961d43b04754d50d817ae3cb1dfc4b3797786466",
+      "payload_bytes": 52,
+      "payload_sha256": "dd343c33c470fed1e87299640e449a7c124a75f563e0d8052bb781ea88e74b46",
       "provider": "ServiceNow",
-      "record_count": 100,
+      "record_count": 0,
       "runs": 3
     }
   ],
