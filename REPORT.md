@@ -1,13 +1,13 @@
 # Public job-board API benchmark
 
-Measured at **2026-12-07T13:20:29+00:00** using 3 sequential requests per list endpoint.
+Measured at **2026-12-14T13:24:36+00:00** using 3 sequential requests per list endpoint.
 
 | ATS and test board | Records | Median latency (ms) | Location present | Published date present | Candidate URL in list | Duplicate IDs | Sampled links reachable |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Greenhouse (GitLab) | 230 | 209.1 | 100% | 100% | 100% | 0 | 100% |
-| Ashby (SearchApi) | 16 | 52.4 | 100% | 100% | 100% | 0 | 100% |
-| Lever (Palantir) | 302 | 845.3 | 100% | 100% | 100% | 0 | 100% |
-| SmartRecruiters (ServiceNow) | 0 | 309.5 | 0% | 0% | 0% | 0 | n/a |
+| Greenhouse (GitLab) | 229 | 99.5 | 100% | 100% | 100% | 0 | 100% |
+| Ashby (SearchApi) | 16 | 36.5 | 100% | 100% | 100% | 0 | 100% |
+| Lever (Palantir) | 309 | 1776.2 | 100% | 100% | 100% | 0 | 100% |
+| SmartRecruiters (ServiceNow) | 2 | 179.6 | 100% | 100% | 0% | 0 | n/a |
 
 ## What this result means
 

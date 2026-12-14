@@ -1,6 +1,6 @@
 {
   "link_sample": 3,
-  "measured_at": "2026-12-07T13:20:29+00:00",
+  "measured_at": "2026-12-14T13:24:36+00:00",
   "providers": [
     {
       "ats_family": "Greenhouse",
@@ -29,14 +29,14 @@
         200
       ],
       "latency_ms": {
-        "max": 258.34,
-        "median": 209.06,
-        "min": 204.98
+        "max": 191.17,
+        "median": 99.55,
+        "min": 80.95
       },
-      "payload_bytes": 3578005,
-      "payload_sha256": "ba5ce2997232f5b5174c2383f28395ea214a252bcf90e5d785e98099dff8be4c",
+      "payload_bytes": 3506964,
+      "payload_sha256": "6fa6e209846200e824231ddc3123a3477ff091634a0ddf8f2078466c0d7c54a5",
       "provider": "GitLab",
-      "record_count": 230,
+      "record_count": 229,
       "runs": 3
     },
     {
@@ -66,9 +66,9 @@
         200
       ],
       "latency_ms": {
-        "max": 173.86,
-        "median": 52.39,
-        "min": 49.57
+        "max": 63.09,
+        "median": 36.54,
+        "min": 25.35
       },
       "payload_bytes": 382439,
       "payload_sha256": "7ed1a07694ff367dd009218630f988cef6e25a5344e45e3f8248589b6adc5fa4",
@@ -103,14 +103,14 @@
         200
       ],
       "latency_ms": {
-        "max": 1980.56,
-        "median": 845.32,
-        "min": 693.66
+        "max": 3813.79,
+        "median": 1776.24,
+        "min": 1104.15
       },
-      "payload_bytes": 5871691,
-      "payload_sha256": "003dc5dd1fa1db6664d2c4c20399e7e0f8c83677556ba0373958e034748de0f5",
+      "payload_bytes": 6016023,
+      "payload_sha256": "5a5e885757876215683276de47db2d49d0d82b903099479e6693bb5e01ce9f75",
       "provider": "Palantir",
-      "record_count": 302,
+      "record_count": 309,
       "runs": 3
     },
     {
@@ -125,10 +125,10 @@
       "endpoint": "https://api.smartrecruiters.com/v1/companies/ServiceNow/postings",
       "field_presence_pct": {
         "application_url": 0.0,
-        "id": 0.0,
-        "location": 0.0,
-        "published_at": 0.0,
-        "title": 0.0
+        "id": 100.0,
+        "location": 100.0,
+        "published_at": 100.0,
+        "title": 100.0
       },
       "http_statuses": [
         200,
@@ -136,14 +136,14 @@
         200
       ],
       "latency_ms": {
-        "max": 622.07,
-        "median": 309.49,
-        "min": 221.79
+        "max": 198.45,
+        "median": 179.61,
+        "min": 165.62
       },
-      "payload_bytes": 52,
-      "payload_sha256": "dd343c33c470fed1e87299640e449a7c124a75f563e0d8052bb781ea88e74b46",
+      "payload_bytes": 4368,
+      "payload_sha256": "133559df9c5e58c650a23058e8481eabc06c8b19c9b4dc03ff058f06b8be2bb3",
       "provider": "ServiceNow",
-      "record_count": 0,
+      "record_count": 2,
       "runs": 3
     }
   ],

@@ -1,0 +1,152 @@
+{
+  "link_sample": 3,
+  "measured_at": "2026-12-14T13:24:36+00:00",
+  "providers": [
+    {
+      "ats_family": "Greenhouse",
+      "candidate_links": {
+        "sampled": 3,
+        "statuses": [
+          200,
+          200,
+          200
+        ],
+        "success_pct": 100.0,
+        "successful": 3
+      },
+      "duplicate_id_count": 0,
+      "endpoint": "https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true",
+      "field_presence_pct": {
+        "application_url": 100.0,
+        "id": 100.0,
+        "location": 100.0,
+        "published_at": 100.0,
+        "title": 100.0
+      },
+      "http_statuses": [
+        200,
+        200,
+        200
+      ],
+      "latency_ms": {
+        "max": 191.17,
+        "median": 99.55,
+        "min": 80.95
+      },
+      "payload_bytes": 3506964,
+      "payload_sha256": "6fa6e209846200e824231ddc3123a3477ff091634a0ddf8f2078466c0d7c54a5",
+      "provider": "GitLab",
+      "record_count": 229,
+      "runs": 3
+    },
+    {
+      "ats_family": "Ashby",
+      "candidate_links": {
+        "sampled": 3,
+        "statuses": [
+          206,
+          206,
+          206
+        ],
+        "success_pct": 100.0,
+        "successful": 3
+      },
+      "duplicate_id_count": 0,
+      "endpoint": "https://api.ashbyhq.com/posting-api/job-board/searchapi?includeCompensation=true",
+      "field_presence_pct": {
+        "application_url": 100.0,
+        "id": 100.0,
+        "location": 100.0,
+        "published_at": 100.0,
+        "title": 100.0
+      },
+      "http_statuses": [
+        200,
+        200,
+        200
+      ],
+      "latency_ms": {
+        "max": 63.09,
+        "median": 36.54,
+        "min": 25.35
+      },
+      "payload_bytes": 382439,
+      "payload_sha256": "7ed1a07694ff367dd009218630f988cef6e25a5344e45e3f8248589b6adc5fa4",
+      "provider": "SearchApi",
+      "record_count": 16,
+      "runs": 3
+    },
+    {
+      "ats_family": "Lever",
+      "candidate_links": {
+        "sampled": 3,
+        "statuses": [
+          200,
+          200,
+          200
+        ],
+        "success_pct": 100.0,
+        "successful": 3
+      },
+      "duplicate_id_count": 0,
+      "endpoint": "https://api.lever.co/v0/postings/palantir?mode=json",
+      "field_presence_pct": {
+        "application_url": 100.0,
+        "id": 100.0,
+        "location": 100.0,
+        "published_at": 100.0,
+        "title": 100.0
+      },
+      "http_statuses": [
+        200,
+        200,
+        200
+      ],
+      "latency_ms": {
+        "max": 3813.79,
+        "median": 1776.24,
+        "min": 1104.15
+      },
+      "payload_bytes": 6016023,
+      "payload_sha256": "5a5e885757876215683276de47db2d49d0d82b903099479e6693bb5e01ce9f75",
+      "provider": "Palantir",
+      "record_count": 309,
+      "runs": 3
+    },
+    {
+      "ats_family": "SmartRecruiters",
+      "candidate_links": {
+        "sampled": 0,
+        "statuses": [],
+        "success_pct": null,
+        "successful": 0
+      },
+      "duplicate_id_count": 0,
+      "endpoint": "https://api.smartrecruiters.com/v1/companies/ServiceNow/postings",
+      "field_presence_pct": {
+        "application_url": 0.0,
+        "id": 100.0,
+        "location": 100.0,
+        "published_at": 100.0,
+        "title": 100.0
+      },
+      "http_statuses": [
+        200,
+        200,
+        200
+      ],
+      "latency_ms": {
+        "max": 198.45,
+        "median": 179.61,
+        "min": 165.62
+      },
+      "payload_bytes": 4368,
+      "payload_sha256": "133559df9c5e58c650a23058e8481eabc06c8b19c9b4dc03ff058f06b8be2bb3",
+      "provider": "ServiceNow",
+      "record_count": 2,
+      "runs": 3
+    }
+  ],
+  "runs_per_provider": 3,
+  "schema_version": 1
+}
